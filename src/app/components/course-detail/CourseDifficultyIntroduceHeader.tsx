@@ -8,12 +8,18 @@ import { Timer, Ruler, Gauge } from "lucide-react";
 import { DifficultyBar } from "../common/DifficultyBar";
 
 
-type CourseDifficultyIntroduceHeader = Pick<GetCourseResponse, "runningTime" | "segments"> & {
+type CourseDifficultyIntroduceHeader = Pick<GetCourseResponse, "runningTime" | "segments" | "courseDifficultyDescriptions"> & {
   difficultyInfo: DifficultyInfo
 };
 
-export default function CourseDifficultyIntroduceHeader({ runningTime, segments, difficultyInfo } : CourseDifficultyIntroduceHeader) {
+export default function CourseDifficultyIntroduceHeader({ runningTime, segments, difficultyInfo, courseDifficultyDescriptions } : CourseDifficultyIntroduceHeader) {
   const allDistance = sumSegmentDistance(segments);
+
+  const difficultyDescriptionItems = courseDifficultyDescriptions.map((description, key) => (
+    <div key={key}>
+      <p>{description}</p>
+    </div>
+  ));
   
   return (
     <div className="course-introduce-main-layer">
@@ -38,6 +44,9 @@ export default function CourseDifficultyIntroduceHeader({ runningTime, segments,
           </div>
         </div>
         <DifficultyBar currentDifficulty={difficultyInfo} />
+        <div className="difficulty-description">
+          {difficultyDescriptionItems}
+        </div>
       </div>
   )
 }
