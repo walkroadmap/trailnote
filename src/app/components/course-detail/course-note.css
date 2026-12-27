@@ -1,5 +1,4 @@
 .course-note {
-  
 }
 
 .course-note .title {
@@ -10,7 +9,15 @@
 }
 
 .course-note .contents {
+  margin-top: 45px;
   display: flex;
   flex-direction: column;
   gap: 15px;
+}
+
+
+@media (max-width: 768px) {
+  .course-note .contents {
+    margin-top: 30px;
+  }
 }
