@@ -23,6 +23,8 @@
   background: white;
   grid-column: 1 / -1;
   border-top: 1px solid currentColor;
+  padding-left: 10px;
+  padding-right: 10px;
 }
 
 @media (prefers-color-scheme: dark)  {
