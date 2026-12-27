@@ -71,7 +71,7 @@ export default async function CourseDetailPage({
       <hr style={{ margin: "30px 0"  }} />
       <CourseIntroduction courseDescriptions={course.courseDescriptions} />
       <hr style={{ margin: "30px 0"  }} />
-      <CourseDifficultyIntroduceHeader runningTime={course.runningTime} segments={course.segments} difficultyInfo={difficultyInfo} />
+      <CourseDifficultyIntroduceHeader runningTime={course.runningTime} segments={course.segments} difficultyInfo={difficultyInfo} courseDifficultyDescriptions={course.courseDifficultyDescriptions} />
       <CourseMap segments={course.segments} isReturn={course.isReturn} locations={course.locations} />
       <HikingGraph segments={course.segments} />
       <CourseDifficultyIntroduce segments={course.segments} />

@@ -31,6 +31,18 @@
   margin: 0 0 0 5px;
 }
 
+.course-introduce-main-layer .difficulty-description {
+  margin-top: 20px;
+  border: 1px solid #b9d48f;
+  font-size: 0.8rem;
+  text-align: left;
+  padding-left: 7px;
+  padding-right: 7px;
+  background-color: #e6f4c8; /* 연두색 포스트잇 */
+  border-radius: 5px;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+}
+
 @media (max-width: 768px) {
   .course-introduce-main-layer {
     margin-top: 30px;
@@ -49,7 +61,21 @@
 
 
 @media (min-width: 768px) {
+  .course-introduce-main-layer .difficulty-description {
+    margin-top: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
   .course-introduce-main-layer .metadata .difficulty-layer {
     display: none;
+  }
+}
+
+
+@media (prefers-color-scheme: dark) {
+  .course-introduce-main-layer .difficulty-description {
+    background-color: #2b3322; /* 눈부시지 않게 어둡게 낮춘 연두색 */
+    border-color: #4a5a36;
   }
 }
